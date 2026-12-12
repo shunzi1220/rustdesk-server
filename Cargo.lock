@@ -4834,7 +4834,7 @@ dependencies = [
 [[package]]
 name = "tungstenite"
 version = "0.29.0"
-source = "git+https://github.com/rustdesk-org/tungstenite-rs?rev=efce47e5364f00a63302cf07ab1fb13ded478914#efce47e5364f00a63302cf07ab1fb13ded478914"
+source = "git+https://github.com/shunzi1220/tungstenite-rs?rev=efce47e5364f00a63302cf07ab1fb13ded478914#efce47e5364f00a63302cf07ab1fb13ded478914"
 dependencies = [
  "bytes",
  "data-encoding",

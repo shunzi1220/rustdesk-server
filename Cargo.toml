@@ -79,4 +79,4 @@ strip = true
 #rpath = true # Not needed
 
 [patch.crates-io]
-tungstenite = { git = "https://github.com/rustdesk-org/tungstenite-rs", rev = "efce47e5364f00a63302cf07ab1fb13ded478914" }
+tungstenite = { git = "https://github.com/shunzi1220/tungstenite-rs", rev = "efce47e5364f00a63302cf07ab1fb13ded478914" }
